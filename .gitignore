@@ -1,0 +1,31 @@
+# .gitignore básico para proyectos .NET
+# Carpetas de compilación
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Archivos de paquetes
+packages/
+*.nupkg
+.project.lock.json
+
+# Resultados de tests y publicación
+TestResults/
+publish/
+
+# Otros
+*.log
+*.pdb
+*.exe
+*.dll
+*.DS_Store
+.idea/
