@@ -1,7 +1,8 @@
 # Gemini Agentic Translator
 
+ [![en](https://img.shields.io/badge/lang-en-blue.svg)](https://github.com/MarcosFHdev/Gemini-Agentic-Workflow/blob/master/README.md)
+
 ![.NET](https://img.shields.io/badge/.NET-10.0-blue) ![C#](https://img.shields.io/badge/C%23-14.0-blue) ![Status](https://img.shields.io/badge/status-experimental-yellow)
- [![en](https://img.shields.io/badge/lang-en-blue.svg)](https://github.com/MarcosFHdev/Gemini-Agentic-Workflow/blob/main/README.md)
 
 Aplicación de consola mínima e interactiva que demuestra un flujo de trabajo agentic para traducción usando Google Gemini (Gemini 2.5 Flash). Múltiples agentes de IA colaboran en secuencia: un `TranslatorAgent` traduce del español al idioma seleccionado por el usuario, y un `QualityAgent` revisa la traducción y sólo sugiere mejoras si detecta errores.
 

@@ -1,6 +1,6 @@
 # Gemini Agentic Translator
 
-[![es](https://img.shields.io/badge/lang-es-yellow.svg)](https://github.com/MarcosFHdev/Gemini-Agentic-Workflow/blob/main/README.es.md)
+[![es](https://img.shields.io/badge/lang-es-yellow.svg)](https://github.com/MarcosFHdev/Gemini-Agentic-Workflow/blob/master/README.es.md)
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-blue) ![C#](https://img.shields.io/badge/C%23-14.0-blue) ![Status](https://img.shields.io/badge/status-experimental-yellow)
 
