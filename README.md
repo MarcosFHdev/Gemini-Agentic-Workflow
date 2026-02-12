@@ -50,4 +50,3 @@ On Windows, you may need to select an appropriate font in the console properties
 
 ---
 > "This readme is made with an agent; the rest of the code is not."
-> "Este readme esta hecho con un agente el resto del codigo no"
